@@ -66,6 +66,5 @@ See [Google Scholar](https://scholar.google.com/citations?user=Kc736lkAAAAJ&hl).
 
 Happy to talk about differentiable modeling, storm surge, and ML for flood hazards.
 
-[![Website](https://img.shields.io/badge/Website-4285F4?style=flat&logo=googlechrome&logoColor=white)](https://sites.google.com/view/rahmanhasanur/home)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Kc736lkAAAAJ&hl)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Md-Rahman-1059)
